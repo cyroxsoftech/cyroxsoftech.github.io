@@ -11,7 +11,7 @@ author: Cyrox Softech
 lang: en-US
 paginate: 3
 # google_analytics: UA-89128710-4
-
+skipped_repos: [".github", "cyroxsoftech.github.io"]
 timezone: Africa/Abidjan
 
 # Build settings
