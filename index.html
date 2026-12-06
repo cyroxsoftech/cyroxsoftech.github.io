@@ -54,3 +54,25 @@ layout: default
 </li>
 </ul> -->
 
+<!-- Pagination links -->
+<div class="pagination justify-content-center">
+  {% if paginator.previous_page %}
+    <a href="{{ paginator.previous_page_path }}" class="page-link previous" aria-label="Previous">
+      <span aria-hidden="true">&laquo;</span>
+      <span class="sr-only">Previous</span>
+    </a>
+  {% else %}
+    <span class="previous">Previous</span>
+  {% endif %}
+  <span class="page_number ">
+    Page: {{ paginator.page }} of {{ paginator.total_pages }}
+  </span>
+  {% if paginator.next_page %}
+    <a href="{{ paginator.next_page_path }}" class="page-link next" aria-label="Next">
+        <span aria-hidden="true">&raquo;</span>
+        <span class="sr-only">Next</span>
+    </a>
+  {% else %}
+    <span class="next ">Next</span>
+  {% endif %}
+</div>

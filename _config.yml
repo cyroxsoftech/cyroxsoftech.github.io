@@ -9,6 +9,7 @@ twitter_username: cyroxsoftech
 github_username: cyroxsoftech
 author: Cyrox Softech
 lang: en-US
+paginate: 3
 # google_analytics: UA-89128710-4
 
 timezone: Africa/Abidjan
@@ -22,6 +23,7 @@ plugins:
   - jekyll-sitemap
   - jekyll-avatar
   - jemoji
+  - jekyll-paginate
 #  - jekyll-mentions
 #  - jekyll-include-cache
 
